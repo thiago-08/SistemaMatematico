@@ -2,5 +2,6 @@
 #define BIB_HPP
 
 int calcularFatorial(int n);
+bool verificaPrimo(int n);
 
 #endif
